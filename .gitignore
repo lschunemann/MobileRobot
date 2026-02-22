@@ -1,0 +1,15 @@
+.bash_history
+.bash_logout
+.bashrc
+.cache/
+.codex/
+.docker/
+.dotnet/
+.local/
+.profile
+.ssh/
+.sudo_as_admin_successful
+.vscode-server/
+.wget-hsts
+robot_code/__pycache__
+robot_code/rplidar_ros
